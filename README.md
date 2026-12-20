@@ -2,7 +2,7 @@
 
 App de chat, call de voz e compartilhar tela pra galera.
 
-**Baixar:** vá em [Releases](../../releases/latest) e baixe `AntiCanja-Setup-0.1.1.exe`.
+**Baixar:** vá em [Releases](../../releases/latest) e baixe o `AntiCanja-Setup-<versão>.exe` mais novo. Depois de instalado, o app se atualiza sozinho.
 
 **Instalar**
 1. Abra o arquivo baixado.
