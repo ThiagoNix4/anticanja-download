@@ -2,7 +2,7 @@
 
 Conversa, call de voz, música e tela compartilhada pra galera. No Windows e no Android.
 
-![Quatro personagens no poleiro da Sala 1, com o Galo DJ tocando e a conversa da sala embaixo](imagens/call.png)
+![Quatro personagens na call da Sala 1, com a música tocando e a conversa da sala embaixo](imagens/call.png)
 
 ## Baixar
 
@@ -28,7 +28,7 @@ Conversa, call de voz, música e tela compartilhada pra galera. No Windows e no 
 ![Tela de início: quem está em cada sala, a música que está tocando e a caixa de busca](imagens/inicio.png)
 
 <p>
-  <img src="imagens/celular-call.png" width="280" alt="Call no celular, com os personagens no poleiro e os botões da música">
+  <img src="imagens/celular-call.png" width="280" alt="Call no celular, com os personagens e os botões da música">
   <img src="imagens/celular-inicio.png" width="280" alt="Tela de início no celular">
 </p>
 
